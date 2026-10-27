@@ -1,0 +1,28 @@
+Noisy dataset created from the real Kaggle Zameen.com data (zameen-updated.csv)
+Original rows: 168,446   Noisy rows: 171,814   Columns: 20
+Total missing cells: 140,915
+
+Injected problems:
+- Text noise (case / extra spaces) in 'city': 20,213 rows
+- Text noise (case / extra spaces) in 'location': 20,213 rows
+- Text noise (case / extra spaces) in 'property_type': 20,213 rows
+- Text noise (case / extra spaces) in 'purpose': 20,213 rows
+- Random ±5% noise added to 'price': 16,844 rows
+- Small GPS noise added to latitude/longitude: 16,844 rows
+- Price outliers (x100 / x1000 typing errors): 673 rows
+- Invalid prices (0, 1, 100, negative): 505 rows
+- Area outliers (x100): 336 rows
+- Bedroom outliers (25-70): 336 rows
+- Bathroom outliers (30-90): 336 rows
+- Invalid coordinates (0, 0): 336 rows
+- Missing values in 'bedrooms': 13,475 rows (8.0%)
+- Missing values in 'baths': 13,475 rows (8.0%)
+- Missing values in 'location': 3,368 rows (2.0%)
+- Missing values in 'price': 1,684 rows (1.0%)
+- Missing values in 'date_added': 1,684 rows (1.0%)
+- Missing values in 'property_type': 842 rows (0.5%)
+- Missing values in 'city': 505 rows (0.3%)
+- Missing latitude/longitude: 5,053 rows (3.0%)
+- Missing area: 2,526 rows (1.5%)
+- Corrupted date text: 838 rows
+- Duplicate rows added: 3,368
