@@ -10,7 +10,7 @@ Every prediction is saved to prediction_history.csv, and past predictions
 can be viewed from the menu.
 
 Text input is case-insensitive: LAHORE, lahore and Lahore give the same result.
-Small spelling mistakes are corrected automatically (e.g. "lahor" -> "lahore").
+Small spelling mistakes are corrected automatically (e.g: "lahor" -> "lahore").
 """
 import os
 import re
